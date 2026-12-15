@@ -89,7 +89,7 @@ def main():
     boards = {b["name"]: b["serviceId"] for b in meta["channel"]["metadata"]["boards"]}
     missing = {p["board"] for p in queue} - set(boards)
     if missing:
-        sys.exit("Boards not found in Pinterest: " + ", ".join(sorted(missing)))
+        sys.exit("Boards Buffer does not see: " + ", ".join(sorted(missing)) + "  ||  Boards Buffer sees: " + ", ".join(sorted(boards)))
 
     got = gql("""query($o: OrganizationId!, $c: [ChannelId!]) { posts(first: 50, input: {organizationId: $o,
         filter: {status: [scheduled], channelIds: $c}, sort: [{field: dueAt, direction: asc}]}) { edges { node { id text dueAt } } } }""",
