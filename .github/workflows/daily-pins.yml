@@ -1,7 +1,9 @@
 name: Daily Pins
 on:
-  schedule:
-    - cron: "17 5,11,18 * * *"   # three chances a day to keep the Buffer queue full
+  # Paused: the 60 Pins in queue.json were scheduled directly in Pinterest on 2026-12-15.
+  # To restart, add new Pins to queue.json and the BUFFER_API_KEY secret, then uncomment:
+  # schedule:
+  #   - cron: "17 5,11,18 * * *"   # three chances a day to keep the Buffer queue full
   workflow_dispatch:
     inputs:
       dry_run:

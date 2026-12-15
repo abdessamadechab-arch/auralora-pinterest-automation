@@ -15,3 +15,8 @@ Publishes 6 Pins a day to the AURALORA Pinterest account (`auraloraliving`) thro
 Actions > Daily Pins > Run workflow. Keep "Only show what would be scheduled" on to publish nothing.
 
 A Pin is skipped when its image or product page is offline. To stop everything, disable the workflow in the Actions tab.
+
+## Status (2026-12-15)
+
+Paused. All 60 Pins in `queue.json` were scheduled directly in Pinterest (22 December 2026 to 1 January 2027),
+and `state.json` marks them as done so this automation never publishes them a second time.
